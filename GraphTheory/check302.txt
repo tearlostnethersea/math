@@ -1,0 +1,6 @@
+vertices 22 edges 60
+edges: a-b1 a-c1 a-b2 a-c2 a-b3 a-c3 a-b4 a-c4 b1-c1 b1-b2 b1-c2 b1-b3 b1-c3 b1-b4 b1-c4 c1-b2 c1-c2 c1-b3 c1-c3 c1-b4 c1-c4 b2-c2 b2-b3 b2-c3 b2-b4 b2-c4 c2-b3 c2-c3 c2-b4 c2-c4 b3-c3 b3-b4 b3-c4 c3-b4 c3-c4 b4-c4 x-u1 u1-a u1-y1 y1-z1 y1-b1 z1-c1 x-u2 u2-a u2-y2 y2-z2 y2-b2 z2-c2 x-u3 u3-a u3-y3 y3-z3 y3-b3 z3-c3 x-u4 u4-a u4-y4 y4-z4 y4-b4 z4-c4
+even counts including self {'a': 10, 'b1': 12, 'b2': 12, 'b3': 12, 'b4': 12, 'c1': 12, 'c2': 12, 'c3': 12, 'c4': 12, 'u1': 13, 'u2': 13, 'u3': 13, 'u4': 13, 'x': 6, 'y1': 10, 'y2': 10, 'y3': 10, 'y4': 10, 'z1': 10, 'z2': 10, 'z3': 10, 'z4': 10}
+local independence in complement {'a': 2, 'b1': 2, 'b2': 2, 'b3': 2, 'b4': 2, 'c1': 2, 'c2': 2, 'c3': 2, 'c4': 2, 'u1': 8, 'u2': 8, 'u3': 8, 'u4': 8, 'x': 9, 'y1': 8, 'y2': 8, 'y3': 8, 'y4': 8, 'z1': 8, 'z2': 8, 'z3': 8, 'z4': 8}
+total domination 8 witness ['b1', 'b2', 'b3', 'u4', 'y1', 'y2', 'y3', 'y4'] failed subsets before witness 405252
+rhs with self 7 without self 6
