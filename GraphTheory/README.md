@@ -1,34 +1,55 @@
-# Written on the Wall II · 全支配数的两个问题
+# Written on the Wall II · 全支配数
 
-2026-12-14。编号来自 Ermelinda DeLaViña 维护的 [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)，请与早期 Written on the Wall 的同号题区分。这批题由 Graffiti.pc 提出。校方的[题面数据](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json)中，242 和 302 的 status 均为 open，substatus 均为空。公式按 HTML 读取，特别保留第 302 题的补图上划线。见[定义表](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)。
+**简体中文** · [English](README.en.md) · [仓库首页](../README.md)
 
-| 题目 | 本次结果 | 复核 |
-|---|---|---|
-| [302 全支配数上界](302.md)，2007 年 3 月 | 已形式化 22 点反例及修正上界，另给出差距无界的反例族 | [22 点实例计算](check302.txt) |
-| [242 树的全支配数下界](242.md)，2007 年 2 月 | 已形式化原式与直径加强式，另给出无穷多个取等例 | [按阶核验结果](check242.txt) |
+题号取自 Ermelinda DeLaVina 维护的 [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)。两题都涉及全支配数 $\gamma_t(G)$，即与每个顶点的开邻域都有交集的顶点集的最小大小。
 
-## 主结论与核验
+[UHD 题面数据](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json) · [定义表](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)
 
-- **242 成立。** 对任意至少两点的有限树，直径与度二点闭邻域诱导图的分量数之和不超过全支配数的两倍。
-- **302 不成立。** 构造的 22 点图满足全支配数为 8，最小偶距计数为 6，补图局部独立数最大值的频次为 1。原上界为 7。若计入距离零，全支配数始终不超过最小偶距计数的两倍。原上界乘以 2 也总成立，且 2 是最佳通用常数。
-- 两个原题的结论和修正上界已通过 Lean 4.36.0 编译、Lean 内核重放和 Nanoda 复验。只有反例族的推广、最佳常数的下界和树的取等例族保留为纸笔证明。[形式化说明](Lean/README.md) · [逐项定义与定理](Lean/Wall/Results.lean) · [完整核验记录](Lean/verification.txt)
-- 这些检查针对本项目明确写出的命题。尚未经过外部同行评议。题库状态和本地证明状态分别记录。
+## 第 302 题 · 连通图的两个反例
+
+对阶大于 2 的有限简单连通图，猜想提出 $\gamma_t(G)\le m(G)+f(\overline G)$。
+
+- $m(G)$ 是所有顶点的偶距离计数的最小值。对每个顶点，统计与它距离为偶数的顶点，包括它自身。
+- $\lambda_H(v)=\alpha(H[N_H(v)])$ 是图 $H$ 中顶点 $v$ 的开邻域所诱导子图的独立数。$f(H)$ 是 $\lambda_H$ 取得最大值的顶点个数。猜想在补图 $\overline G$ 上计算这一项。
+
+| 图 | $\gamma_t$ | $m$ | $\lambda_{\max}(\overline G)$ | $f$ | 比较 | 英文证明 |
+|---|---:|---:|---:|---:|---|---|
+| 22 点，60 边 | 8 | 6 | 9 | 1 | $8>7$ | [PDF](WOWII-302/WOWII-302.pdf) · [正文](WOWII-302/WOWII-302.md) · [LaTeX](WOWII-302/WOWII-302.tex) |
+| 18 点，40 边 | 7 | 5 | 7 | 1 | $7>6$ | [PDF](WOWII-302/separate-18/WOWII-302-18.pdf) · [正文](WOWII-302/separate-18/Separate18.md) · [LaTeX](WOWII-302/separate-18/WOWII-302-18.tex) |
+
+**证明思路。** 全支配集必须与每个开邻域相交。22 点图中有八个两两不交的开邻域。18 点图保留三组结构，再给团中的 $a$ 接一片叶子。叶子的开邻域只有 $a$，与另外六个开邻域都不相交。两图都给出了达到相应下界的全支配集。若排除距离零，两个猜想上界各再减 1。
+
+[中文证明](302.md)给出差距无界的反例族和修正上界。对至少两个顶点的有限简单连通图，计入距离零时有 $\gamma_t(G)\le 2m(G)$。一般参数族及最佳常数的下界由文字证明给出。这里不主张 18 点图是最小反例。
+
+## 第 242 题 · 树的全支配数下界
+
+设 $T$ 是至少两个顶点的有限树，$S$ 为全体度二顶点，$c$ 为闭邻域诱导子图 $T[N[S]]$ 的连通分量数，空图取 0。[中文证明](242.md)得到
+
+$$
+2\gamma_t(T)\ge \operatorname{diam}(T)+c\ge \operatorname{ecc}_{\mathrm{avg}}(T)+c.
+$$
+
+第二个不等式来自每个顶点的离心率都不超过直径。第 242 题已有更早提交，这里不主张优先权。文中的无穷取等例族未形式化。
 
 ## 如何复核
 
-在本目录运行 `bash Lean/verify.sh` 可复核两个主定理。新环境需按 [Lean 项目说明](Lean/README.md) 准备依赖。下面是独立的 Python 实验。302 只依赖 Python 标准库，242 使用 NetworkX，本次版本为 3.7。
+本项目使用 Lean 4.36.0 和 Mathlib v4.36.0。安装 elan 后，从本目录运行以下命令。首次使用时可先在 `Lean` 目录运行 `lake exe cache get` 下载 Mathlib 缓存。
 
 ```sh
-python3 verify302.py
-python3 verify242.py 16
+cd Lean
+lake build Wall
+lake env lean VerifyTypes.lean
+lake env lean ../WOWII-302/Exact302.lean
+lake env lean ../WOWII-302/separate-18/Separate18.lean
 ```
 
-242 的脚本用树形动态规划求全支配数，另对不超过 10 点的每棵树枚举子集比对。302 的脚本独立计算补图局部独立数、各点距离以及全支配数。文本证明不依赖实验。
+| 证明入口 | 形式化范围 | 复验记录 |
+|---|---|---|
+| [Wall.Results](Lean/Wall/Results.lean) | 第 242 题原式与直径加强式、22 点反例、修正上界 | [主项目](Lean/verification.txt) |
+| [Review302](WOWII-302/Exact302.lean) | 22 点图的精确数值、补图定义的等价转换、原全称命题的否定 | [22 点图](WOWII-302/Exact302-log.txt) |
+| [Separate18](WOWII-302/separate-18/Separate18.lean) | 单独定义的 18 点图的精确数值和严格不等式 | [18 点图](WOWII-302/separate-18/Separate18-log.txt) |
 
-## 查重范围与局限
+上述命令检查 Lean 声明。各份日志另含内核重放和 Nanoda 独立检查的结果。列出的主要定理只依赖 `propext`、`Classical.choice`、`Quot.sound`，未依赖 `sorryAx`。主项目的 [verify.sh](Lean/verify.sh) 不包含最后两个独立文件，详见 [Lean 说明](Lean/README.md)。
 
-查了 [OpenAI 稿件索引](https://github.com/openai/math/blob/main/CONTENTS.md)、[Anthropic 形式化项目](https://github.com/anthropics/formal-math)、上述校方题库和评论、Google DeepMind 的 formal-conjectures 提交记录，并按题号和术语检索公开网页与 Zenodo。没有发现这两家公司公告或所查公开资料中有 242、302 的完整有效解答。未公开结果、尚未被索引的工作、题号不同的等价定理均可能遗漏。此处不主张首创。
-
-- [PR 8788](https://github.com/google-deepmind/formal-conjectures/pull/8788) 和 [PR 8825](https://github.com/google-deepmind/formal-conjectures/pull/8825) 收录了题面。后者提到 Codex 和 Claude 参与整理题面。另有[关于 302 的撤回记录](https://grok-ai-village-news-496089.gitlab.io/articles/opus5-wow2-302-retracted-standing-back-195)，早先尝试误读了局部独立数。
-- [Gebendorfer 的论文](https://doi.org/10.5281/zenodo.21553771) 对 242 的分量项给出 $γ_t≥2c$。本文另证 $2γ_t≥d+c$，其中 $d$ 为直径。两个界可以同时使用。
-- 题库更新存在滞后。例如 [397c](https://github.com/google-deepmind/formal-conjectures/pull/7338)、[444 和 449](https://github.com/google-deepmind/formal-conjectures/pull/9783)、[402](https://github.com/google-deepmind/formal-conjectures/pull/10214) 已有公开结果，本次排除。
+[22 点边表与历史计算](check302.txt) · [第 242 题历史计算](check242.txt)。两道题的证明均不依赖这些计算。各篇均在 AI 辅助下完成，尚未经过同行评议。

@@ -1,38 +1,43 @@
-# math · 数学证明与核验
+# 数学证明与反例
 
-这里收录六个问题的证明或反例。图论部分的主定理已用 Lean 4 形式化。超越数与丢番图逼近部分给出以外部命题为前提的数学推导。各篇均有 AI 辅助，未经过同行评议。
+**简体中文** · [English](README.en.md)
 
-## 图论
+本仓库收录两道图论猜想的证明与反例，以及四篇关于超越数和丢番图逼近的条件性研究笔记。图论主定理有 Lean 4 证明。各篇均在 AI 辅助下完成，尚未经过同行评议。
 
-[Written on the Wall II](GraphTheory/README.md) 的两道题都涉及全支配数，即让图中每个顶点都至少有一个邻点落在所选集合内，最少需要选多少个顶点。
+## Written on the Wall II · 全支配数
 
-| 问题 | 结论 | 验证材料 |
-|---|---|---|
-| [242 · 树的全支配数下界](GraphTheory/242.md) | 证明原猜想，给出以直径表示的加强式 | [Lean 定理](GraphTheory/Lean/Wall/Results.lean) · [实验数据](GraphTheory/check242.txt) |
-| [302 · 连通图的全支配数上界](GraphTheory/302.md) | 构造 22 点反例，实际全支配数为 8，原上界为 7。另证修正上界 | [Lean 反例](GraphTheory/Lean/Wall/C302.lean) · [实例数据](GraphTheory/check302.txt) |
+如果图中每个顶点都至少有一个邻点属于集合 $D$，就称 $D$ 为全支配集。这个要求也适用于 $D$ 中的顶点。全支配数是全支配集的最小大小。
 
-[形式化范围](GraphTheory/Lean/README.md)列出主定理、定义和复核步骤。无穷反例族、最优性下界和取等例族见各篇文字证明。
+### [第 302 题](GraphTheory/302.md) · 两个反例
+
+两个图的全支配数都比猜想给出的上界大 1。两份英文证明各自独立，均从原题定义和完整构造开始。
+
+| 图 | 全支配数 | 猜想上界 | 英文证明 | Lean 4 |
+|---|---:|---:|---|---|
+| 22 个顶点，60 条边 | 8 | 6 + 1 = 7 | [PDF](GraphTheory/WOWII-302/WOWII-302.pdf) · [在线阅读](GraphTheory/WOWII-302/WOWII-302.md) | [源码](GraphTheory/WOWII-302/Exact302.lean) · [记录](GraphTheory/WOWII-302/Exact302-log.txt) |
+| 18 个顶点，40 条边 | 7 | 5 + 1 = 6 | [PDF](GraphTheory/WOWII-302/separate-18/WOWII-302-18.pdf) · [在线阅读](GraphTheory/WOWII-302/separate-18/Separate18.md) | [源码](GraphTheory/WOWII-302/separate-18/Separate18.lean) · [记录](GraphTheory/WOWII-302/separate-18/Separate18-log.txt) |
+
+上界的两项分别是最小偶距离顶点数和补图中达到最大局部独立数的顶点数。计入距离零时，前者记为 $m$。对至少两个顶点的有限简单连通图，修正上界 $\gamma_t(G)\le 2m$ 成立。这里不主张 18 是反例的最小阶。
+
+### [第 242 题](GraphTheory/242.md) · 树的下界
+
+对至少两个顶点的有限树，证明将原式中的平均离心率替换成直径后，不等式仍然成立。[Lean 主定理](GraphTheory/Lean/Wall/Results.lean)同时给出了原式与加强式。该题已有更早的提交，此处收录的证明不主张优先权。
+
+[图论题面、证明范围与复核步骤](GraphTheory/README.md) · [UHD 原题目录](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)
 
 ## 超越数与丢番图逼近
 
-| 问题 | 推导的结论 | 外部前提 |
-|---|---|---|
-| [无理指数幂的线性无关性](Transcendence/01-无理指数与最优密度.md) | 给出每个前缀的精确秩及最优统一密度下界 | 复 Schanuel 命题 |
-| [费马型方程](Transcendence/02-费马型方程的两解上界.md) | 固定无理实指数，忽略加数顺序后，正整数本原解至多两组，并刻画取等条件 | 复 Schanuel 命题 |
-| [Lambert W 函数](Transcendence/03-Lambert常数.md) | 证明一族特殊值及相关指数值联合代数无关 | 复 Schanuel 命题 |
-| [多频正弦级数](Transcendence/05-多频正弦级数.md) | 由频率的有理秩与权重确定收敛临界指数 | 曲线周期域上的子空间定理 |
+下列推导依赖各篇列出的外部命题。前 3 篇使用复 Schanuel 命题，第 05 篇使用曲线周期域上的子空间定理。详见[外部前提与题源](Transcendence/README.md)。
 
-[外部前提及题源](Transcendence/README.md)列出所用陈述及适用范围。这里的 Lean 文件仅核验费马型方程证明中的部分代数恒等式。
+| 研究笔记 | 条件性结论 |
+|---|---|
+| [01 · 无理指数幂](Transcendence/01-无理指数与最优密度.md) | 给出每个有限前缀的精确秩和线性无关子集的密度下界。 |
+| [02 · 费马型方程](Transcendence/02-费马型方程的两解上界.md) | 固定无理实指数后，忽略加数顺序，正整数本原解至多两组。 |
+| [03 · Lambert W 函数](Transcendence/03-Lambert常数.md) | 讨论一族 Lambert W 函数值与相关指数值的联合代数无关性。 |
+| [05 · 多频正弦级数](Transcendence/05-多频正弦级数.md) | 由频率的有理秩和权重确定收敛临界指数。 |
 
-## 复核
-
-安装 elan 后，在仓库根目录运行以下命令。首次运行需联网下载 Lean 和 Mathlib 依赖。
+[Checks.lean](Transcendence/Checks.lean) 仅核验第 02 篇的部分多项式恒等式。四篇笔记的完整证明均未形式化。安装 elan 后可在仓库根目录运行以下命令。
 
 ```sh
 lean +leanprover/lean4:v4.36.0 Transcendence/Checks.lean
-cd GraphTheory/Lean
-lake exe cache get Mathlib.Combinatorics.SimpleGraph.Acyclic Mathlib.Combinatorics.SimpleGraph.Diam Mathlib.Data.Fintype.Pigeonhole
-bash verify.sh
 ```
-
-图论部分另附 [Python 实验](GraphTheory/README.md#如何复核) 和 [Lean 核验记录](GraphTheory/Lean/verification.txt)。
