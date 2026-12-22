@@ -6,9 +6,9 @@
 
 ## Written on the Wall II · 图的支配数
 
-### [第 384b 题](GraphTheory/WOWII-384b/完整证明.md) · 二重支配数与局部三角形数
+### [第 384b 题](GraphTheory/384b.md) · 二重支配数与局部三角形数
 
-在 $n>2$ 阶有限简单连通图中，设各顶点参与的三角形数共有 $t$ 种不同取值。证明存在大小至多为 $\lfloor n-t/2\rfloor$ 的顶点集，使每个集合外顶点至少有两个邻点在集合内。[英文证明](GraphTheory/WOWII-384b/WOWII-384b.md) · [Lean 定理](GraphTheory/WOWII-384b/Lean/Recheck/Expanded017.lean) · [复核报告](GraphTheory/WOWII-384b/严格复核.md)
+在 $n>2$ 阶有限简单连通图中，设各顶点参与的三角形数共有 $t$ 种不同取值。证明存在大小至多为 $\lfloor n-t/2\rfloor$ 的顶点集，使每个集合外顶点至少有两个邻点在集合内。[英文证明](GraphTheory/WOWII-384b/WOWII-384b.md) · [PDF](GraphTheory/WOWII-384b/WOWII-384b.pdf) · [LaTeX](GraphTheory/WOWII-384b/WOWII-384b.tex) · [Lean 定理](GraphTheory/WOWII-384b/Exact384b.lean) · [核验日志](GraphTheory/WOWII-384b/Exact384b-log.txt) · [复核报告](GraphTheory/WOWII-384b/Review384b.md)
 
 ### 全支配数
 

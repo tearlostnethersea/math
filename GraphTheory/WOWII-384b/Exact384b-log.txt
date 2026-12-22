@@ -1,0 +1,482 @@
+Exact384b.lean is a byte-identical copy of Lean/Recheck/Expanded017.lean.
+The following existing verification logs refer to the canonical Expanded017 module.
+
+=== Lean compile log ===
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+== Audit017 ed766d10a8fa707b82144091bf059b2d5217b7cd4eeef3c5888ec4a140a968ae ==
+'Audit017.bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.core_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.core_M_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.lex_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.high_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.twice_M_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.minDegThree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Global017 f168f4a6355516818fdd3ebf9c20a9f987bf99aaf4b18fafcf80c34cad150bea ==
+'Audit017.component_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.connected_M_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.full_of_componentTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.component_triangleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.component_lift_removable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.full_of_strong_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Audit017Root e3becc6a1cf1ad67fb7575ca69ef5b000fbdb2d1ad69de6fe590536a3e77e936 ==
+'Audit017.independent_prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.tight_independent_neighborhood_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.distinct_counts_le_high_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.high_triangleCount_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.supported_counts_le_high_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.supported_ear_twice_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.supported_ear_tight_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.large_count_after_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.no_blockers_count_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.triangleCount_eq_of_twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Unique017 cd3a6397caadb0c01e7a6584c83541ddd086877bbd9beed5557252689fb6647e ==
+'Audit017.Unique.optimal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.exchange144' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.center_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.unique_ear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.special_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.unique_ear_extremal_or_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.slack_of_excess_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.jzero_edges_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Pair017 3a6aaade2b029dae1caba423036fc207946dfdd25e261f68807a1646006802cf ==
+'Audit017.Pair.triangle_atmost_one_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.edges_few_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partIII_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partIII_two_ears' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.triangle_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partIII_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Weak017 e93a61e16e154695d8eae51a04f08e95fe434ed190c5f32ab887f683e22f7181 ==
+'Audit017.original_of_core_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Audit017Placement eb65c6e6f2ec6183ba24fe7533cda4d50ed52437df821b028d205b43a2c6ccee ==
+Audit017Placement.lean:247:0: warning: automatically included section variable(s) unused in theorem `Audit017.pair_union_triangle_witness`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+== Cubic017 2644227645c338c187e75fd3b2ccff4e0baf60dceeea838e99a7ff5564126eed ==
+'Audit017.Pair.adjacent_cubic_same_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+== DefinitionsBridge017 523a3a82d6ee82e12be71c08646849a5f045fdf5dc920ff045ea4231dc28d834 ==
+'WOW384bSpec.gamma_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOW384bSpec.triangles_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOW384bSpec.image_card_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PartII017 74eaac332b783ef757e0206e49ee7ad6bbcb60a04165cb605355576a39d3e8a5 ==
+'Audit017.Pair.partII_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partII_no_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partII_single_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Ear017Consequences 1eb7ce876e5d830032df7c86bbcb8b0a9a0e861fd77e2ad0646a30d2e11cfa5c ==
+'Audit017.cubic_next_to_ear_counts_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.adjacent_ears_pendant_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+== UniqueCounts017 c6141602bed47eebd52efff3378b6f52fe1d347028fa6a63f58032d11ce46c0c ==
+'Audit017.Unique.saturated_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.tight_center_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.jzero_saturation_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.jzero_positive_defect_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PartIICount017 801d3703d4bec28feae76c5cb8efa98ef3edf980503711f1d029975c178e7214 ==
+'Audit017.Pair.triangle_bound_by_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partII_two_count_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.triangle_bound_of_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partII_b_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.matching_edges_twice_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partII_a_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+== UniqueClass017 7c2bc813d978e5a97dff9f56f9a77537312d654ae2559288ab7eff5bc8e244cb ==
+'Audit017.Unique.blockers_classified' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Nonadjacent017 b2c77bdd1d3fa91df25eea2d98afa4aac29b09f55e71322c5abd1cfc690d3d34 ==
+'Audit017.strong_local_two_nonadjacent_ears' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Exchange017 4b88e9b2096f735df2cf9c949b360963d1cf886e2d89bcc3a901971dc69009dd ==
+'Audit017.Pair.no_other_touches_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EvenBudget017 d6cae54795bfe3613d78978186964e3641cede7121d3e6cfc2eee98a9b8c3f8f ==
+'Audit017.tight_adjacent_ear_even_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.tight_no_ear_even_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ZeroDefect017 8802c60200ee6550790b0a9471be7ac7557456d2bdc3db8f8862f9f85febf68a ==
+'Audit017.Unique.twiceEdges_eq_two_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.edges_le_treeCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.zero_defect_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SmallUnique017 b0861cfd4552cf4ece39f619e4618322ea207f4fd5dcf22a98b0e8c048b88949 ==
+'Audit017.unique_ear_high_order_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RemainingBranches017 daa8a73554154502e5d66365d81eb59dcc42f94451b70bfbb3d0f8532f4f49ec ==
+'Audit017.component_from_unique_and_double_blocker' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Shape017 196ee75222ff84f293bfc9c2d0c05cf139493a9169eca442ca6a9132abe572fd ==
+'Audit017.Pair.extract_double_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoMove017 424f60d286f69153413af1e6710ace12f389c87cc2b54977de28f87d02413c96 ==
+'Audit017.Unique.pair_obstructor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.eligible_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.zero_defect_pair_obstructor' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarSaturation017 bb9eacf7667211023913a4cf377d8b4c9c446e57a42fb1ef3d8631a384c08eb3 ==
+EarSaturation017.lean:49:5: warning: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EarSaturation017.lean:52:19: warning: Variable name `hbf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hbf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Audit017.Unique.ordinary_missing_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.ordinary_missing_two_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Intersect017 0cf80be65a07062f33894319f789478120ff8d502b9996bb794fba4c9051a288 ==
+'Audit017.Pair.intersect_failure_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partII_neighbor_pairs_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partII_intersect_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Pair.partII_four_not_full_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Disjoint017 82622519e8e57a1d6c484026dd4762033a291e15e432a2cbe33420f1cef1bda5 ==
+'Audit017.Pair.W_not_all_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Eligible017 40cc880c0e600a1a6d2fe7a52ff438907ee9a7c6e289d24e5b1ec972137b8e53 ==
+'Audit017.Unique.zero_defect_eligible_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneEnd017 1241bbfd722de58e434313b74454fc0cd696a9de88d59f77980faa4e5efb1739 ==
+'Audit017.Unique.nonedge_endpoint_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.nonedge_endpoint_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.swappable_omitting_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.ordinary_endpoint_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TriangleExpr017 a414afb31ba8050ce293dcbc4ea255aff891b0602290e7367b6c1e732dfd94c4 ==
+'Audit017.Pair.triangle_eq_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PartIIEnd017 29827c047520c55f27240429c182d248fc7eff457325998320bb1c3030f39187 ==
+'Audit017.Pair.partII_double_shape_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ThreePath017 a080592d7ff99861e1437d987107c8017d6b3e0c696cbe22d941c6ee86450bc5 ==
+'Audit017.Unique.zero_defect_three_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Classes017 4441df5eb4ca5db19259f09ae84ea6c01505cd9555ad13f9b4351a31d9a06dbb ==
+'Audit017.original_even_or_all_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.all_graphs_one_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneEndCompare017 41bdbe7a5dfe9f3025b4b499f81c8ef1fd0ee7f52fa91dbe64917381332728a9 ==
+'Audit017.Unique.only_two_forces_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.one_end_count_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PartIIComplete017 dcc9854743af3db06efc381e39b5ba49de76562f6f2efcd80a76572d52248f40 ==
+'Audit017.Pair.partII_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OrdLeaves017 b96a8c218711657994797d5d80701b37410ad6b243de9c93012c340647ad40f1 ==
+'Audit017.Unique.ordinary_zero_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Overlap017 a0c4bdc464d7a12ba58478f363efb812cc24b964605b1476de8e02bf394ef989 ==
+'Audit017.original_of_componentSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.counterexample_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RelativePacking017 140af96550d5b0091f569d4d2c4a8ccb037bcfba05b23e6e7f9f464369e3c1ec ==
+'Audit017.zero_attachment_two_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+== FinalBridge017 3cf034b04e7c4f40e5bfb23acb0322ce0f0f499e29af2fdbae993af44f9a904f ==
+'Audit017.original_from_unique_ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OnlyUnique017 09d9fc47fbbc68fa68a9eb7a8dfca7820f218ffb23751c13aea08d70c87f3225 ==
+'Audit017.strong_component_nonunique_ears' depends on axioms: [propext, Classical.choice, Quot.sound]
+== FewEligible017 0cffbeed9e584d7e0f57d1daca5f3fd7b3f8bd75d7708f36dc415abdb4ff6ac7 ==
+'Audit017.Unique.zero_defect_few_eligible_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== AttachedZero017 4c8a04fa034585e855247a27940a5589b7a9fde4bfb7b364261af72b6ae4e176 ==
+'Audit017.original_two_high_attachment' depends on axioms: [propext, Classical.choice, Quot.sound]
+== FloorBridge017 795aad92ef6c93409688f7f3ff6d6a78475c283859f2c2039ad55a02887201c1 ==
+'Audit017.original_floor_iff_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOW384bSpec.benchmark_iff_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SingleComponent017 ee337f366586650fce9367d822be16731c392ad77ef1355e051dacea5497ed5d ==
+SingleComponent017.lean:97:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [triangleCount, core_triangles, show ((G.cliqueFinset 3).filter (z ∈ ·)).card = 0 from tz] at pos
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Audit017.counterexample_single_component_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.original_order_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TripleLeaves017 3d1a257f041ffb7b8be0e9a15277e0b715eeb6d1209fba0acfcf42ecf01e99ce ==
+'Audit017.Unique.three_eligible_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PendantExterior017 1ecd31e650dd11b6325879ccb1e77dfe1b85b9bf730788f347909bd8637add8a ==
+PendantExterior017.lean:8:0: warning: automatically included section variable(s) unused in theorem `Audit017.component_full_degree`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Audit017.original_nonleaf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TripleDone017 2c2ecf9e48fdc7e8e83dea378f31bfcbc14d8a63109ceaaac613546e2370844e ==
+'Audit017.Unique.zero_defect_three_large_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== MinTwo017 865f55261b459cf5d4bb98631e96a6d00d2fe2c8590a0bf3d8cc5aada8d98b42 ==
+'Audit017.original_min_degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.counterexample_zero_are_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+== UniqueStop017 0788c1d5aef2e79ae691fe69cb9abf9750640a649a788f85c728747179ba2780 ==
+'Audit017.Unique.zero_defect_eliminate_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.unique_ear_final_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+== DoubleLeaf017 d88de44d6e056d93b9cab39f49bbe4365a1d6b4f5f88b7edd6ddb588020f7920 ==
+'Audit017.Unique.one_block_two_leaf_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+== H3Layout017 68369844e46893b255cef9046c2ec93b706601b6a2c47f2429570f2bcf8b8f72 ==
+'Audit017.Unique.h3_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+== H3Counts017 c565c50b2bd24d1ff023bdffa65aaabe61820c764c9f21cfc9bf66d7bf06495e ==
+'Audit017.Unique.h3_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SmallPath017 8d22c23bd65bed6e745bd1b3d362a016723d99f6fcec2c30ef22b69fc4da29fe ==
+'Audit017.Unique.zero_defect_three_small_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== UniqueResidual017 21ffeae149fdaf7a2992a065eeb2be724e4fb134394cf24f1b3f7a4388496926 ==
+'Audit017.Unique.unique_positive_blocker_or_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+== UniqueRemainder017 b1e485af22c7991393d0a0a903bdb24a5ad14e37f878743f52f0ca64c15d909a ==
+'Audit017.original_from_positive_blockers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.unique_remainder_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoBlock017 335eb91b9b542412fb4f8ffd6f540a0e9759a140aa622a884975d864d7dbf791 ==
+'Audit017.Unique.two_blockers_avoid_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+== H3Fix017 a9267c1fc791de0d35e97a84c6a5b2929db13e2fc5b5edd14339a8b45c9c9cff ==
+'Audit017.Unique.h3_layout_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarShape017 cf094bec7822f273750a4c38f84ad98906a1507755eac5485bffe7737efe52ce ==
+'Audit017.Unique.ear_shape_avoids_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+== H3Unique017 5f53e6ceb3723951620a09675dd5ca2eaf990947b7670ca1bd18a371a095154d ==
+'Audit017.Unique.h3_one_blocker_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.h3_positive_residual_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockExchange017 7db17cc923b497a10f58f87c2d7a2d374eee9ac42075d0df9c0f3232ba6972f5 ==
+'Audit017.Unique.one_block_tight_observer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.one_block_swap_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+== DoubleWitness017 fc0f8fcb9e609a681f1215cb2a0b99c19ffef32a09ffcbda3ca77bd808ff13cf ==
+'Audit017.Unique.two_blockers_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockLeaf017 e920528a961ed901785b4fc169641190a4785f4db5d6c46aa47666fad1bafde3 ==
+'Audit017.Unique.exceptional_tight_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+== AvoidU017 509be47efe667dbf31a3d088ea0e5ebcd4b0aeb388ba4c98baaeb9b969f8c45e ==
+'Audit017.Unique.ear_swap_avoids_edge_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.two_tri_blocker_edge_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.both_swappable_avoidances' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockCases017 b3b11c7bae8e88c2738361c33d86232ce2b9747452d322ae3f2ecd9633af8f9b ==
+'Audit017.Unique.one_block_swap_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TightFour017 2939de33ee6a3a138df7d5896d09358520e2c7161561e114eea105b37542e193 ==
+'Audit017.Unique.two_blockers_tight_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockU017 7e695a045600d82bf4439d5d98578e8a7058867fbaae66fdecafa1c71372de1b ==
+'Audit017.Unique.one_block_nonedge_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.one_block_edge_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TightLeaves017 2359328de92580b659d5f8af6f75b49bfdfca11c1089ecee3493a53629c858e1 ==
+'Audit017.Unique.tight_leaves_swappable' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EightyTwo017 e780b7c592fa952b61f0c888ddcf0ad5fc3b16d368d417ca851bb1e42ac4369c ==
+'Audit017.Unique.iv82_exists_swappable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.iv82_double_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockExceptionCounts017 a325c979909ac48ec5d17ac6506fff9710369905f47b65efc6c6b479aacd261a ==
+'Audit017.Unique.one_mate_center_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.two_mate_observer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.one_block_exception_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SpecialOne017 2bb512454fff3094cc3ae75126bf6c3b1a6f95b1d828e8c0b557b4ec55187d1e ==
+SpecialOne017.lean:10:38: warning: Variable name `tr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _tr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SpecialOne017.lean:11:16: warning: Variable name `rn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _rn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Audit017.Unique.one_center_two_leaves_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockEndBridge017 9aa2bf65411caf44d4b104f4c265f7af8198cddee3cba6abdb82428b2289101e ==
+'Audit017.Unique.one_block_single_end_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EightyTwoOut017 345a98d28e86a9edf1fdcce31986406545be3797883734b033bb74a89039bf4f ==
+'Audit017.Unique.iv82_outside_ordinary_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockForest017 ddeb759795ced884d02fdd35938846aa2d415b2782dd4f32146cde923360a4d9 ==
+'Audit017.Unique.one_block_special_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.one_block_avoid_U_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OutsideOne017 c3281c70a9d6551450642622386c60943c168a4850a0c15af95c9891e3fede16 ==
+'Audit017.Unique.one_block_outside_special_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EightyTwoIn017 4655d1ffff7429800ca35917f3b7c4855dd730d0bd77149336364763d4ac6041 ==
+'Audit017.Unique.iv82_inside_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.iv82_ordinary_in_reduces_to_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+== NoTight017 c6e01dcb90be702686f6290c90889a059117637aeb94009b3ef817a15b4036bd ==
+'Audit017.Unique.two_blockers_no_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockNames017 19209f3892d082c832b5b444c5cf0e2e93c449acabeaad6fe8e41aa5da0a3002 ==
+'Audit017.Unique.one_block_named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.one_block_sparse_specials' depends on axioms: [propext, Classical.choice, Quot.sound]
+== MateTight017 c773c1eb736d795a7cf42d687e7137c3a5563a660e1afff9cf5515c900c1f141 ==
+MateTight017.lean:13:39: warning: Variable name `ab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Audit017.Unique.mate_terminal_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EightyTwoFour017 28d3c17f5e72f1844722b016fc2f7c548d3fb60891e372bb708b1e6ed121c22b ==
+'Audit017.Unique.iv82_four_ordinary_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== DoubleEndExchange017 1bd4cd0ea621e7a9e88f1fdb9cf015fc2ad53174bbeddc4c001719b78aec256c ==
+'Audit017.Unique.double_endpoint_ext_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.double_end_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockSeven017 1c2ed78cda67ca80d13032f023a79ee30b90826b36ef271d03849618f70eb581 ==
+'Audit017.Unique.one_block_section_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+== MateSwap017 2c00b96faf1da8ae5eee257664265e68315d5803db59084ec1a8a12b9841dd08 ==
+'Audit017.Unique.mate_terminal_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EightyTwoMate017 20c0d01c40ff66afc79ecc49807be75da0445c4ec32866dd1348ffcff8672cfa ==
+'Audit017.Unique.iv82_mate_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+== DoubleEndCompare017 419bb96fc8087f424f565a4c31ed801c3967b7324fea3ef8d826907f41409592 ==
+'Audit017.Unique.double_endpoint_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.one_block_double_end_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockHigh017 f52e498972730cdfe98ef4d1bf493f449363bd4ca6197215427d2f7e10b617ba ==
+'Audit017.Unique.one_block_high_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EightyTwoCases017 6fa15bbb3ebcf0c00aaf68892ac4e0574146bb85548ac468e08c5c8222025a37 ==
+'Audit017.Unique.iv82_ordinary_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.iv82_branch_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SectionEightOne017 dc310169ed89d97abd4b32ef448d6e2fbf8c58006d58facccb6133d98ed2b373 ==
+'Audit017.Unique.one_block_section_eight_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarFullW017 5269938a9050aed1a1f7ad84b0e3394d7fc4583779ec3bdaae7ecbd690a817a9 ==
+'Audit017.Unique.ear_fullW_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarOverlap017 6ee7248f3a5ddbf87da04ab4b6e1423ec9e1c83b1c3b782f54b4db0a9ec2398b ==
+'Audit017.Unique.ear_intersect_failure_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.narrow_spike_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarMateTwo017 6fb122275d46030e2e353153b07722183c051a66cc0ac3a0317767a60def0f93 ==
+'Audit017.Unique.paired_p_count_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockEightReduce017 45894e1c137fb041f36f8ed5eab54a2a5a3d7b7fd18900b77aaa05ad46516882 ==
+'Audit017.Unique.one_block_eight_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarFullU017 93dbd8bc70433dece588ef82032a481bd3e6b9ccff774516919dc64834bab229 ==
+'Audit017.Unique.ear_fullU_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarDoubleData017 a1aa380f2fca8d6d0a22ad0ab1f5b759e5ca114f07426e05ac435c528e53bbba ==
+'Audit017.Unique.extract_ear_double_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EightyTwoLast017 cf6cf502cfe6f02c2369527c9e563429decba6f226ab19373e43e2eeac9d416c ==
+'Audit017.Unique.iv82_only_last_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WOrdinary017 344badf99e6a6ddfcc04513bc58c49710ccdc7604a2f41e1cdc18600e9ceef68 ==
+'Audit017.Unique.disjoint_high_ordinary_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.disjoint_high_W_mate_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarPinPair017 164f85a4fc4e02d1ff51626f3651de8a5873badfe71d61b59e2c205a0536cf97 ==
+'Audit017.Unique.pin_pair_saturates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.pin_pair_no_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OneBlockAll017 785bf711d87ec35e9adfafded5ed55f80c4fcb17ceb680c69854980f78d16c2b ==
+'Audit017.Unique.positive_one_blocker_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OverlapEndTools017 84453ad837b05cb99b3d2d522b1b3cdbfa7700399ac40ae83d1f9c2aa53317d3 ==
+'Audit017.Unique.external_missing_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.no_swappable_three_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.three_special_no_local_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WHFour017 a2446bd376226808b7e5050691d0002221dc96ca4493d8ed73b3e776833ac4a4 ==
+'Audit017.Unique.disjoint_high_ordinary_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarCenterResult017 13ac26e2fdd898ad12afbb61fe562aa9e22c39104e8d4ed03e3c7f442e1e6f79 ==
+'Audit017.Unique.actual_fullU_no_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.actual_fullW' depends on axioms: [propext, Classical.choice, Quot.sound]
+== OverlapComplete017 3727ea6753b265191cac2aca72a8850b0a28530fbd5b3e4bef8f17e8bdfd44ac ==
+'Audit017.Unique.intersecting_two_blockers_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarTouch017 97387c5f063d0e02eceda09134758d70d16c79fba9803837cd8da048bb6e9524 ==
+'Audit017.Unique.actual_fullU_one_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WTerminalSwap017 80857eb817cacaabcdd7f4f9e0a3edd853422dde8119c59663610e8beb0a7081 ==
+'Audit017.Unique.terminal_six_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarFork017 e14453ecc5283f0bc363259b382e8e471f9eb6e89dd73a56487bbc22d6d8afb9 ==
+'Audit017.Unique.leaf_three_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+== FourCStart017 b03d2738aa5e66383c05d121248b8ed85b84f7b254fd6740021075e412d7344d ==
+'Audit017.Unique.four_no_swappable' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WHFourPath017 67ca48c2c26a656790a399174dd697e100767ba2d020e11b5f2d04cf6e74ebe8 ==
+'Audit017.Unique.high_ordinary_A_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarBoth017 61b626455446f1cbce9a4e250bbcacc486ffa353ba36ead756b228aa566598fd ==
+EarBoth017.lean:83:62: warning: Unused tactic linter: `change (U ∪ W).card ≤ X.card` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Audit017.Unique.actual_fullU_two_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WHFinish017 73c7fa2de7b51f6f7e2b68b987ebf26152cf5751fdd201d5d21018d126d82454 ==
+'Audit017.Unique.cap_four_path_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.cap_four_center_fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+== FourW017 a1a7027a3ddc4c366af1da08ce8e62501bd48127633917d3cb028c956373f605 ==
+'Audit017.Unique.four_disjoint_W_not_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarBudget017 fc054150a8000252f4c4d682bb64948cf282cb05923e66c0881197b41649165c ==
+'Audit017.Unique.ear_disjoint_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.ear_disjoint_large_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+== FourCComplete017 db33be9a1b0664f5dd8f55efb4eb9c4a533b533fa4a10019d47037f4ab0696b1 ==
+'Audit017.Unique.four_disjoint_free_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarHighOrd017 f27cd25bf602cfdb763c2148dd06dff7aca8173cc587fefab0c41a33c1a985bc ==
+'Audit017.Unique.ear_high_ordinary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarDisjointPath017 dbcdde057a38fb5bab32cbd2ff1db0641d91b707fa59a692441856f576703b64 ==
+'Audit017.Unique.ear_disjoint_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WHClose017 a7531b6751c86695518b3f667775e70b52d08f47ef2c9c08a621f63bc317c188 ==
+'Audit017.Unique.terminal_q_case_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== EarLastMate017 30af09b74b6d4f4ca4781e2351682d6cd7db063e7e1f30595d1c2f6d4f9b6706 ==
+'Audit017.Unique.ear_terminal_mate_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+== DisjointComplete017 f5b51d70dc0b4734a79d0f4a85c7292e99cae321c6f3dd110c44ecf6c4fdefa5 ==
+'Audit017.Unique.ear_disjoint_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoBlockerClosure017 309bfb6eee70bccd57457e7438f599c5c9806208ec8c677eac4ebc3175c4bedd ==
+'Audit017.Unique.two_blocker_residual_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WOW384b 6261962445b56d372b59668f61cbb0b3e640a94c5abf49945301e237a18e1abd ==
+'Audit017.wow384b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.wow384b_nat_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ExactWOW384b 7a74b7a36b3c1c6c88514cfb9295ce0b36c3b10feb8c25c5ae2d68291f3599df ==
+'WOW384bSpec.conjecture384b' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Expanded017 d4931b3b65ded171fa2f636368ba636d80d5813862fe9d41c2643a1dd68b866f ==
+'Audit017.core_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.exchange144' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.positive_one_blocker_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit017.Unique.two_blocker_residual_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WOW384bSpec.conjecture384b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review017.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review017.edge_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review017.empty_edge_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 118 modules
+
+=== Nanoda independent verification log ===
+{
+  "use_stdin": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "pp_to_stdout": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "Review017.bound",
+    "Review017.edge_cap",
+    "Review017.empty_edge_counterexample",
+    "WOW384bSpec.conjecture384b",
+    "Audit017.wow384b"
+  ],
+  "pp_options": {
+    "proofs": false
+  }
+}
+theorem Review017.bound.{u_1} :
+  forall {V : Type u_1} [inst._@.Expanded017.2518722083._hygCtx._hyg.3 : Fintype V]
+    [inst._@.Expanded017.2518722083._hygCtx._hyg.6 : DecidableEq V] (G : SimpleGraph V)
+    [inst._@.Expanded017.2518722083._hygCtx._hyg.11 : DecidableRel (SimpleGraph.Adj G)],
+  SimpleGraph.Connected G → LT.lt (OfNat.ofNat 2) (Fintype.card V) → Exists
+    (fun (D : Finset V) =>
+    And
+      (forall (v : V),
+      Not (Membership.mem D v) → LE.le (OfNat.ofNat 2) (Finset.card (Finset.filter (SimpleGraph.Adj G v) D)))
+      (LE.le (Nat.cast (Finset.card D))
+        (Int.floor
+          (HSub.hSub (Nat.cast (Fintype.card V))
+            (HDiv.hDiv
+              (Nat.cast
+                (Finset.card
+                  (Finset.image
+                    (fun (v : V) =>
+                    Finset.card
+                      (Finset.filter (fun (s : Finset V) => Membership.mem s v)
+                        (SimpleGraph.cliqueFinset G (OfNat.ofNat 3)))) Finset.univ))) (OfNat.ofNat 2)))))) :=
+  _
+
+theorem Review017.edge_cap.{u_1} :
+  forall {V : Type u_1} [inst._@.Expanded017.3184120229._hygCtx._hyg.3 : Fintype V]
+    [inst._@.Expanded017.3184120229._hygCtx._hyg.6 : DecidableEq V] (G : SimpleGraph V) (D : Finset V) (s : Nat),
+  LE.le (Finset.card (Finset.filter (fun (v : V) => LT.lt (OfNat.ofNat 1) (Audit017.d G D v)) D)) s → LE.le s
+      (Finset.card D) →
+  LE.le (Nat.cast (Finset.card (Audit017.Pair.edges G D)))
+    (HAdd.hAdd (HSub.hSub (Nat.cast (Finset.card D)) (Nat.cast s)) (Nat.cast (Nat.choose s (OfNat.ofNat 2)))) :=
+  _
+
+theorem Review017.empty_edge_counterexample.{u_1} :
+  forall {V : Type u_1} [inst._@.Expanded017.1045998547._hygCtx._hyg.3 : Fintype V]
+    [inst._@.Expanded017.1045998547._hygCtx._hyg.6 : DecidableEq V] (G : SimpleGraph V),
+  let D : Finset V := EmptyCollection.emptyCollection;
+  let s : Nat := OfNat.ofNat 1;
+  And (LE.le (Finset.card (Finset.filter (fun (v : V) => LT.lt (OfNat.ofNat 1) (Audit017.d G D v)) D)) s)
+    (Not
+      (LE.le (Nat.cast (Finset.card (Audit017.Pair.edges G D)))
+        (HAdd.hAdd (HSub.hSub (Nat.cast (Finset.card D)) (Nat.cast s)) (Nat.cast (Nat.choose s (OfNat.ofNat 2)))))) :=
+  _
+
+theorem WOW384bSpec.conjecture384b.{u_1} :
+  forall {α : Type u_1} [inst._@.ExactWOW384b.3461601726._hygCtx._hyg.3 : Fintype α]
+    [inst._@.ExactWOW384b.3461601726._hygCtx._hyg.6 : DecidableEq α] (G : SimpleGraph α)
+    [inst._@.ExactWOW384b.3461601726._hygCtx._hyg.11 : DecidableRel (SimpleGraph.Adj G)],
+  SimpleGraph.Connected G → LT.lt (OfNat.ofNat 2) (Fintype.card α) → (let T : Finset Nat :=
+    Finset.image (WOW384bSpec.numTrianglesAtVertex G) Finset.univ;
+  LE.le (Nat.cast (WOW384bSpec.kDominationNumber G (OfNat.ofNat 2)))
+    (Int.floor (HSub.hSub (Nat.cast (Fintype.card α)) (HDiv.hDiv (Nat.cast (Finset.card T)) (OfNat.ofNat 2))))) :=
+  _
+
+theorem Audit017.wow384b.{u} :
+  forall {V : Type u} [inst._@.WOW384b.2383361497._hygCtx._hyg.3 : Fintype V]
+    [inst._@.WOW384b.2383361497._hygCtx._hyg.6 : DecidableEq V] (G : SimpleGraph V),
+  SimpleGraph.Connected G → LT.lt (OfNat.ofNat 2) (Fintype.card V) → LE.le
+    (HAdd.hAdd (Audit017.γ G) (HDiv.hDiv (HAdd.hAdd (Audit017.t G) (OfNat.ofNat 1)) (OfNat.ofNat 2)))
+    (Fintype.card V) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 13242 declarations with no errors
+leanexport 0 nanoda 0

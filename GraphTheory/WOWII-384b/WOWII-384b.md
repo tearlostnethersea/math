@@ -1,6 +1,8 @@
 # Written on the Wall II, Conjecture 384b — Local triangle counts and 2-domination
 
-[Chinese version](完整证明.md) · [Lean theorem](Lean/Recheck/Expanded017.lean) · [Verification instructions](../README.en.md#verification)
+**tearlostnethersea**
+
+[Chinese version](../384b.md) · [Lean theorem](Lean/Recheck/Expanded017.lean) · [Verification instructions](../README.en.md#verification) · [PDF](WOWII-384b.pdf) · [LaTeX](WOWII-384b.tex) · [Exact Lean source](Exact384b.lean) · [Verification log](Exact384b-log.txt)
 
 **Theorem.** Let $G$ be a finite simple connected graph of order $n>2$. Write $\tau(v)$ for the number of triangles containing $v$, and put $T(G)=\{\tau(v):v\in V(G)\}$. Then
 
@@ -8,7 +10,7 @@ $$
 \gamma_2(G)\le\left\lfloor n-\frac{|T(G)|}{2}\right\rfloor .
 $$
 
-Here $\gamma_2(G)$ is the minimum size of a set $D$ such that every vertex outside $D$ has at least two neighbors in $D$. This is an English translation of the revised proof. The theorem has been [verified in Lean](Lean/Recheck/Expanded017.lean). The [review report in Chinese](严格复核.md) describes the correspondence between the formal proof and the written argument. The proof uses neither an upper bound on the order of the graph nor enumeration of graphs.
+Here $\gamma_2(G)$ is the minimum size of a set $D$ such that every vertex outside $D$ has at least two neighbors in $D$. This is an English translation of the revised proof. The theorem has been [verified in Lean](Lean/Recheck/Expanded017.lean). The [review report in Chinese](Review384b.md) describes the correspondence between the formal proof and the written argument. The proof uses neither an upper bound on the order of the graph nor enumeration of graphs.
 
 **Outline.** We work with complements of 2-dominating sets. After discarding edges that lie in no triangle, we cover the vertices of degree at least three by two sets, each of which can be removed on its own. When the sets have equal size, local exchanges force the large triangle counts to occur at too few vertices to accommodate all the distinct values required. The most involved case is that of a single vertex of degree two. We fix its two neighbors on the same side of a partition and call them the centers.
 
