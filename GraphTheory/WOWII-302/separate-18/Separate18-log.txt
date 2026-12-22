@@ -1,0 +1,31 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Separate18.witness :
+  G.Connected ∧
+    Fintype.card V = 18 ∧
+      #G.edgeFinset = 40 ∧ gammaT G = 7 ∧ univ.inf' ⋯ (evens G) = 5 ∧ univ.sup (localAlpha G) = 7 ∧ multiplicity G = 1
+Separate18.failure : univ.inf' ⋯ (evens G) + multiplicity G < gammaT G
+'Separate18.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separate18.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Separate18
+theorem Separate18.witness :
+  And (SimpleGraph.Connected Separate18.G)
+    (And (Eq (Fintype.card Separate18.V) (OfNat.ofNat 18))
+      (And (Eq (Finset.card (SimpleGraph.edgeFinset Separate18.G)) (OfNat.ofNat 40))
+        (And (Eq (Wall.gammaT Separate18.G) (OfNat.ofNat 7))
+          (And (Eq (Finset.inf' Finset.univ _ (Wall.C302.evens Separate18.G)) (OfNat.ofNat 5))
+            (And (Eq (Finset.sup Finset.univ (Wall.C302.localAlpha Separate18.G)) (OfNat.ofNat 7))
+              (Eq (Wall.C302.multiplicity Separate18.G) (OfNat.ofNat 1))))))) :=
+  _
+
+theorem Separate18.failure :
+  LT.lt (HAdd.hAdd (Finset.inf' Finset.univ _ (Wall.C302.evens Separate18.G)) (Wall.C302.multiplicity Separate18.G))
+    (Wall.gammaT Separate18.G) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 7375 declarations with no errors

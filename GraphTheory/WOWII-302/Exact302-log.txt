@@ -1,0 +1,43 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+def Review302.conjecture302 : Prop :=
+∀ (W : Type) [inst : Fintype W] (H : SimpleGraph W) (hc : H.Connected),
+  2 < Fintype.card W → gammaT H ≤ univ.inf' ⋯ (evens H) + freqMax Hᶜ
+def Wall.Total.{u_1} : {V : Type u_1} → SimpleGraph V → Finset V → Prop :=
+fun {V} G D => ∀ (v : V), ∃ w ∈ D, G.Adj v w
+def Wall.gammaT.{u_1} : {V : Type u_1} → SimpleGraph V → ℕ :=
+fun {V} G => sInf {k | ∃ D, Total G D ∧ #D = k}
+def Wall.C302.evens : {V : Type} → [Fintype V] → SimpleGraph V → V → ℕ :=
+fun {V} [Fintype V] G v => #{w | G.dist v w % 2 = 0}
+def Review302.admissible : {W : Type} → SimpleGraph W → W → Finset W → Prop :=
+fun {W} H v S => ↑S ⊆ H.neighborSet v ∧ H.IsIndepSet ↑S
+def Review302.lambdaAt : {W : Type} → [Fintype W] → SimpleGraph W → W → ℕ :=
+fun {W} [Fintype W] H v => (filter (admissible H v) univ.powerset).sup card
+def Review302.freqMax : {W : Type} → [Fintype W] → SimpleGraph W → ℕ :=
+fun {W} [Fintype W] H => #{v | lambdaAt H v = univ.sup (lambdaAt H)}
+Review302.witness :
+  G.Connected ∧
+    Fintype.card V = 22 ∧
+      #G.edgeFinset = 60 ∧ gammaT G = 8 ∧ univ.inf' ⋯ (evens G) = 6 ∧ univ.sup (lambdaAt Gᶜ) = 9 ∧ freqMax Gᶜ = 1
+Review302.refute302 : ¬conjecture302
+'Review302.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review302.refute302' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exact302
+theorem Review302.witness :
+  And (SimpleGraph.Connected Wall.C302.G)
+    (And (Eq (Fintype.card Wall.C302.V) (OfNat.ofNat 22))
+      (And (Eq (Finset.card (SimpleGraph.edgeFinset Wall.C302.G)) (OfNat.ofNat 60))
+        (And (Eq (Wall.gammaT Wall.C302.G) (OfNat.ofNat 8))
+          (And (Eq (Finset.inf' Finset.univ _ (Wall.C302.evens Wall.C302.G)) (OfNat.ofNat 6))
+            (And (Eq (Finset.sup Finset.univ (Review302.lambdaAt (Compl.compl Wall.C302.G))) (OfNat.ofNat 9))
+              (Eq (Review302.freqMax (Compl.compl Wall.C302.G)) (OfNat.ofNat 1))))))) :=
+  _
+
+theorem Review302.refute302 : Not Review302.conjecture302 := _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 7398 declarations with no errors

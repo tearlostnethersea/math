@@ -1,0 +1,60 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.86in,top=0.73in,bottom=0.72in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{color}
+\definecolor{sourceblue}{rgb}{0.08,0.23,0.38}
+\usepackage[colorlinks=true,urlcolor=sourceblue]{hyperref}
+\hypersetup{pdftitle={An 18-vertex counterexample to Conjecture 302 of Written on the Wall II},pdfauthor={tearlostnethersea}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\Gb}{\overline G}
+\begin{document}
+\begin{center}
+{\Large\bfseries An 18-vertex counterexample to Conjecture 302}\\[5pt]
+{\large tearlostnethersea}
+\end{center}
+\textbf{Conjecture 302.}
+For every finite simple connected graph $G$ with $|V(G)|>2$, the proposed bound is
+\[
+  \gamma_t(G)\le m(G)+f(\Gb).
+\]
+Here $N_H(v)$ denotes the open neighborhood of $v$ in $H$. A set $D\subseteq V(G)$ is a total dominating set if $N_G(v)\cap D\ne\varnothing$ for every vertex $v$, including those in $D$. The minimum size of such a set is $\gamma_t(G)$. With $d_G$ denoting shortest-path distance, put
+\[
+ e(v)=|\{w\in V(G):d_G(v,w)\text{ is even}\}|,\qquad m(G)=\min_{v\in V(G)}e(v).
+\]
+Thus $e(v)$ counts $v$ itself. In the complement $\Gb$, distinct vertices are adjacent exactly when they are nonadjacent in $G$. Let $\alpha(H)$ be the maximum size of a set of pairwise nonadjacent vertices in $H$, and let $H[S]$ denote the subgraph induced by $S$. Define
+\[
+ \lambda_H(v)=\alpha\bigl(H[N_H(v)]\bigr),\qquad
+ f(H)=\bigl|\{v\in V(H):\lambda_H(v)=\max_{w\in V(H)}\lambda_H(w)\}\bigr|.
+\]
+\textbf{Construction.}
+Let $I=\{1,2,3\}$. Form a clique $C=\{a\}\cup\{b_i,c_i:i\in I\}$. Add distinct vertices $x,t$ and $u_i,y_i,z_i$ for $i\in I$. Attach $t$ as a leaf at $a$. The only other edges to add are
+\[
+ xu_i,\quad u_i a,\quad u_i y_i,\quad y_i z_i,\quad y_i b_i,\quad z_i c_i\qquad(i\in I).
+\]
+This simple graph has $7+2+9=18$ vertices and $\binom{7}{2}+1+3\cdot6=40$ edges. Each vertex outside $C$ except $x$ has exactly one neighbor in $C$, and $x$ is adjacent to $u_1$. Thus $G$ is connected.
+
+\textbf{Total domination.}
+Every total dominating set must meet the seven open neighborhoods
+\[
+ N_G(t)=\{a\},\qquad N_G(y_i)=\{u_i,z_i,b_i\},\qquad N_G(z_i)=\{y_i,c_i\}\quad(i\in I).
+\]
+These sets are pairwise disjoint, so $\gamma_t(G)\ge 7$. Conversely, take $D=\{a,u_1,b_2,b_3,y_1,y_2,y_3\}$.
+The vertex $a$ dominates $t$, and $u_1$ dominates both $x$ and $y_1$. The vertices $b_2,b_3$ dominate $y_2,y_3$, respectively. Each $y_i$ dominates $u_i$ and $z_i$. Every vertex of $C$ has a neighbor among $a,b_2,b_3$. Thus $\gamma_t(G)=7$.
+
+\textbf{Even distances.}
+The successive distance layers from $x$, starting at distance zero, are
+\[
+ \{x\},\qquad \{u_i:i\in I\},\qquad \{a,y_1,y_2,y_3\},\qquad \{t\}\cup\{b_i,c_i,z_i:i\in I\}.
+\]
+Indeed, the neighbors of the $u_i$ other than $x$ form exactly the third set. Every remaining vertex is adjacent to $a$ or some $y_i$. Thus $e(x)=1+4=5$. Each vertex outside $C$ other than $x$ is at distance two from the six clique vertices other than its unique neighbor in $C$. From $a$, all $y_j,z_j$ are at distance two. From $b_i$, all $u_j,z_j$ are at distance two, and from $c_i$, all $u_j,y_j$ are at distance two, in each case via $C$. Hence $e(v)\ge 7$ for $v\ne x$, proving $m(G)=5$.
+
+\textbf{Frequency in the complement.}
+An independent set in $\Gb[N_{\Gb}(v)]$ is precisely a clique in $G$ disjoint from $\{v\}\cup N_G(v)$. Every vertex outside $C$ has degree at most three, so a clique containing any such vertex has at most four vertices. Thus $C$ is the unique maximum clique. Only $x$ has its closed neighborhood disjoint from $C$. Hence $\lambda_{\Gb}(x)=7$, and no other vertex attains this value. It follows that $f(\Gb)=1$.
+
+\textbf{Conclusion.} Conjecture 302 fails, since $\gamma_t(G)=7>6=5+1=m(G)+f(\Gb)$.
+If distance zero is excluded, the right-hand side decreases to $4+1=5$.\hfill$\square$
+
+\small\textit{Source.} E. DeLaVina, \href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/}{\textit{Written on the Wall II}}, Graffiti.pc, Conjecture 302, March 1, 2007.
+\end{document}

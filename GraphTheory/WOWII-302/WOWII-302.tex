@@ -1,0 +1,60 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.86in,top=0.73in,bottom=0.72in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{color}
+\definecolor{sourceblue}{rgb}{0.08,0.23,0.38}
+\usepackage[colorlinks=true,urlcolor=sourceblue]{hyperref}
+\hypersetup{pdftitle={A counterexample to Conjecture 302 of Written on the Wall II},pdfauthor={tearlostnethersea}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\Gb}{\overline G}
+\begin{document}
+\begin{center}
+{\Large\bfseries A counterexample to Conjecture 302 of \textit{Written on the Wall II}}\\[5pt]
+{\large tearlostnethersea}
+\end{center}
+\textbf{Conjecture 302.}
+For every finite simple connected graph $G$ with $|V(G)|>2$, the proposed bound is
+\[
+  \gamma_t(G)\le m(G)+f(\Gb).
+\]
+Here $N_H(v)$ denotes the open neighborhood of $v$ in $H$. A set $D\subseteq V(G)$ is a total dominating set if $N_G(v)\cap D\ne\varnothing$ for every vertex $v$, including those in $D$. The minimum size of such a set is $\gamma_t(G)$. With $d_G$ denoting shortest-path distance, put
+\[
+ e(v)=|\{w\in V(G):d_G(v,w)\text{ is even}\}|,\qquad m(G)=\min_{v\in V(G)}e(v).
+\]
+Thus $e(v)$ counts $v$ itself. In the complement $\Gb$, distinct vertices are adjacent exactly when they are nonadjacent in $G$. Let $\alpha(H)$ be the maximum size of a set of pairwise nonadjacent vertices in $H$, and let $H[S]$ denote the subgraph induced by $S$. Define
+\[
+ \lambda_H(v)=\alpha\bigl(H[N_H(v)]\bigr),\qquad
+ f(H)=\bigl|\{v\in V(H):\lambda_H(v)=\max_{w\in V(H)}\lambda_H(w)\}\bigr|.
+\]
+\textbf{Construction.}
+Let $I=\{1,2,3,4\}$. Form a clique $C=\{a\}\cup\{b_i,c_i:i\in I\}$. Introduce a vertex $x$ and distinct new vertices $u_i,y_i,z_i$ for each $i\in I$. Add exactly the following edges
+\[
+ xu_i,\quad u_i a,\quad u_i y_i,\quad y_i z_i,\quad y_i b_i,\quad z_i c_i\qquad(i\in I).
+\]
+This simple graph has $9+1+12=22$ vertices and $\binom{9}{2}+4\cdot6=60$ edges. It is connected since each $u_i,y_i,z_i$ has a neighbor in $C$ and $x$ is adjacent to $u_1$.
+
+\textbf{Total domination.}
+Every total dominating set meets all eight open neighborhoods
+\[
+ N_G(y_i)=\{u_i,z_i,b_i\},\qquad N_G(z_i)=\{y_i,c_i\}\qquad(i\in I).
+\]
+They are pairwise disjoint, so $\gamma_t(G)\ge 8$. Conversely, let $D=\{y_1,y_2,y_3,y_4,u_1,b_2,b_3,b_4\}$.
+Each $y_i$ dominates $u_i$ and $z_i$. The vertex $u_1$ dominates $x$ and $y_1$, and $b_i$ dominates $y_i$ for $i=2,3,4$. Since $D$ contains three vertices of $C$, every vertex of $C$ has a neighbor in $D$. Hence $\gamma_t(G)=8$.
+
+\textbf{Even distances.}
+The successive distance layers from $x$, starting at distance zero, are
+\[
+ \{x\},\qquad \{u_i:i\in I\},\qquad \{a\}\cup\{y_i:i\in I\},\qquad \{b_i,c_i,z_i:i\in I\}.
+\]
+Indeed, the neighbors of the $u_i$ other than $x$ form exactly the third set, and every remaining vertex is adjacent to $a$ or some $y_i$. Thus $e(x)=1+5=6$. Each $u_i,y_i,z_i$ has just one neighbor in $C$, so the other eight clique vertices are at distance two. From $a$, all $y_j,z_j$ are at distance two. From $b_i$, all $u_j,z_j$ are at distance two, and from $c_i$, all $u_j,y_j$ are at distance two, in each case via $C$. Hence $e(v)\ge9$ for $v\ne x$, proving $m(G)=6$.
+
+\textbf{Frequency in the complement.}
+An independent set in $\Gb[N_{\Gb}(v)]$ is precisely a clique in $G$ disjoint from $\{v\}\cup N_G(v)$. Every vertex outside $C$ has degree at most four, so a clique meeting $V(G)\setminus C$ has at most five vertices. Thus $C$ is the unique maximum clique. Only $x$ has its closed neighborhood disjoint from $C$. Hence $\lambda_{\Gb}(x)=9$, and no other vertex attains this value. It follows that $f(\Gb)=1$.
+
+\textbf{Conclusion.} Conjecture 302 fails, since $\gamma_t(G)=8>7=6+1=m(G)+f(\Gb)$.
+If distance zero is excluded, the right-hand side decreases to $5+1=6$.\hfill$\square$
+
+\small\textit{Source.} E. DeLaVina, \href{https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/}{\textit{Written on the Wall II}}, Graffiti.pc, Conjecture 302, March 1, 2007.
+\end{document}
