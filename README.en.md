@@ -6,9 +6,9 @@ This repository covers three graph theory conjectures and four conditional argum
 
 ## Written on the Wall II · Domination in graphs
 
-### [Conjecture 384b](GraphTheory/WOWII-384b/完整证明.md) · 2-domination and triangle counts
+### [Conjecture 384b](GraphTheory/WOWII-384b/WOWII-384b.md) · 2-domination and triangle counts
 
-For a connected simple graph with $n>2$ vertices, let $t$ count the distinct numbers of triangles incident to a vertex. There is a set of at most $\lfloor n-t/2\rfloor$ vertices such that every vertex outside it has at least two neighbors in the set. [Lean theorem](GraphTheory/WOWII-384b/Lean/Recheck/Expanded017.lean) · [Verification notes in Chinese](GraphTheory/WOWII-384b/严格复核.md)
+For a connected simple graph with $n>2$ vertices, let $t$ count the distinct numbers of triangles incident to a vertex. There is a set of at most $\lfloor n-t/2\rfloor$ vertices such that every vertex outside it has at least two neighbors in the set. [Chinese proof](GraphTheory/WOWII-384b/完整证明.md) · [Lean theorem](GraphTheory/WOWII-384b/Lean/Recheck/Expanded017.lean) · [Verification notes in Chinese](GraphTheory/WOWII-384b/严格复核.md)
 
 ### Total domination
 
