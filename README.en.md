@@ -2,9 +2,15 @@
 
 [简体中文](README.md) · **English**
 
-This repository covers two graph theory conjectures and four conditional arguments in transcendence theory and Diophantine approximation. The main graph theory results have Lean 4 proofs. The notes were written with AI assistance and have not undergone peer review.
+This repository covers three graph theory conjectures and four conditional arguments in transcendence theory and Diophantine approximation. The main graph theory results have Lean 4 proofs. The notes were written with AI assistance and have not undergone peer review.
 
-## Written on the Wall II · Total domination
+## Written on the Wall II · Domination in graphs
+
+### [Conjecture 384b](GraphTheory/WOWII-384b/完整证明.md) · 2-domination and triangle counts
+
+For a connected simple graph with $n>2$ vertices, let $t$ count the distinct numbers of triangles incident to a vertex. There is a set of at most $\lfloor n-t/2\rfloor$ vertices such that every vertex outside it has at least two neighbors in the set. [Lean theorem](GraphTheory/WOWII-384b/Lean/Recheck/Expanded017.lean) · [Verification notes in Chinese](GraphTheory/WOWII-384b/严格复核.md)
+
+### Total domination
 
 A total dominating set is a set of vertices such that every vertex has a neighbor in the set, including each member of the set itself. The total domination number is the minimum size of such a set.
 

@@ -1,10 +1,14 @@
-# Written on the Wall II · Total domination
+# Written on the Wall II · Domination in graphs
 
 [简体中文](README.md) · **English** · [Repository home](../README.en.md)
 
-The numbering follows [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), maintained by Ermelinda DeLaVina. Both conjectures concern the total domination number $\gamma_t(G)$, the minimum size of a vertex set meeting every open neighborhood.
+The numbering follows [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), maintained by Ermelinda DeLaVina. Conjectures 242 and 302 concern the total domination number $\gamma_t(G)$, the minimum size of a vertex set meeting every open neighborhood.
 
 [UHD conjecture data](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json) · [Definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)
+
+## [Conjecture 384b](WOWII-384b/完整证明.md) · 2-domination and triangle counts
+
+For a connected simple graph with $n>2$ vertices, let $t$ count the distinct numbers of triangles incident to a vertex. There is a set of at most $\lfloor n-t/2\rfloor$ vertices such that every vertex outside it has at least two neighbors in the set. [Lean theorem](WOWII-384b/Lean/Recheck/Expanded017.lean) · [Verification notes in Chinese](WOWII-384b/严格复核.md)
 
 ## Conjecture 302 · Two connected counterexamples
 
@@ -42,14 +46,16 @@ lake build Wall
 lake env lean VerifyTypes.lean
 lake env lean ../WOWII-302/Exact302.lean
 lake env lean ../WOWII-302/separate-18/Separate18.lean
+lake env python3 ../WOWII-384b/Lean/Recheck/verify.py
 ```
 
 | Entry point | Formalized statements | Verification log |
 |---|---|---|
+| [Review017](WOWII-384b/Lean/Recheck/Expanded017.lean) | Conjecture 384b, including the floor bound and a dominating set witness | [Lean](WOWII-384b/Lean/Recheck/compile.log) · [Nanoda](WOWII-384b/Lean/Recheck/nanoda.log) |
 | [Wall.Results](Lean/Wall/Results.lean) | Conjecture 242 and its diameter strengthening, the 22-vertex counterexample and the replacement bound | [Main project](Lean/verification.txt) |
 | [Review302](WOWII-302/Exact302.lean) | Exact values for the 22-vertex graph, equivalence of the complement formulations and the negation of the universal conjecture | [22 vertices](WOWII-302/Exact302-log.txt) |
 | [Separate18](WOWII-302/separate-18/Separate18.lean) | Exact values and the strict inequality for a separately defined 18-vertex graph | [18 vertices](WOWII-302/separate-18/Separate18-log.txt) |
 
-The commands above check the Lean declarations. The logs also record kernel replay and independent checks by Nanoda. The listed main theorems depend only on `propext`, `Classical.choice` and `Quot.sound`, with no dependency on `sorryAx`. The main [verification script](Lean/verify.sh) does not run the two standalone files. See the [Lean project notes in Chinese](Lean/README.md) for details.
+For 384b the Python script compiles 118 Lean modules and sends five targets to Nanoda. It requires Python 3, `leanexport` and `nanoda_bin`. The commands above check the Lean declarations. The logs also record kernel replay and independent checks by Nanoda. The listed main theorems depend only on `propext`, `Classical.choice` and `Quot.sound`, with no dependency on `sorryAx`. The main [verification script](Lean/verify.sh) does not run the separate checks for 302 or 384b. See the [Lean project notes in Chinese](Lean/README.md) for details.
 
-The [22-vertex edge list and historical calculations](check302.txt) and [earlier computations for Conjecture 242](check242.txt) are supplementary. Neither proof depends on these computations. The notes were written with AI assistance and have not undergone peer review.
+The [22-vertex edge list and historical calculations](check302.txt) and [earlier computations for Conjecture 242](check242.txt) are supplementary. The proofs are independent of these computations. The notes were written with AI assistance and have not undergone peer review.

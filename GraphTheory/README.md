@@ -1,10 +1,14 @@
-# Written on the Wall II · 全支配数
+# Written on the Wall II · 图的支配数
 
 **简体中文** · [English](README.en.md) · [仓库首页](../README.md)
 
-题号取自 Ermelinda DeLaVina 维护的 [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)。两题都涉及全支配数 $\gamma_t(G)$，即与每个顶点的开邻域都有交集的顶点集的最小大小。
+题号取自 Ermelinda DeLaVina 维护的 [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)。第 242 题与第 302 题涉及全支配数 $\gamma_t(G)$，即与每个顶点的开邻域都有交集的顶点集的最小大小。
 
 [UHD 题面数据](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json) · [定义表](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)
+
+## [第 384b 题](WOWII-384b/完整证明.md) · 二重支配数与局部三角形数
+
+在 $n>2$ 阶有限简单连通图中，设各顶点参与的三角形数共有 $t$ 种不同取值。证明存在大小至多为 $\lfloor n-t/2\rfloor$ 的顶点集，使每个集合外顶点至少有两个邻点在集合内。[Lean 定理](WOWII-384b/Lean/Recheck/Expanded017.lean) · [复核报告](WOWII-384b/严格复核.md)
 
 ## 第 302 题 · 连通图的两个反例
 
@@ -42,14 +46,16 @@ lake build Wall
 lake env lean VerifyTypes.lean
 lake env lean ../WOWII-302/Exact302.lean
 lake env lean ../WOWII-302/separate-18/Separate18.lean
+lake env python3 ../WOWII-384b/Lean/Recheck/verify.py
 ```
 
 | 证明入口 | 形式化范围 | 复验记录 |
 |---|---|---|
+| [Review017](WOWII-384b/Lean/Recheck/Expanded017.lean) | 第 384b 题的向下取整上界和支配集存在性 | [Lean](WOWII-384b/Lean/Recheck/compile.log) · [Nanoda](WOWII-384b/Lean/Recheck/nanoda.log) |
 | [Wall.Results](Lean/Wall/Results.lean) | 第 242 题原式与直径加强式、22 点反例、修正上界 | [主项目](Lean/verification.txt) |
 | [Review302](WOWII-302/Exact302.lean) | 22 点图的精确数值、补图定义的等价转换、原全称命题的否定 | [22 点图](WOWII-302/Exact302-log.txt) |
 | [Separate18](WOWII-302/separate-18/Separate18.lean) | 单独定义的 18 点图的精确数值和严格不等式 | [18 点图](WOWII-302/separate-18/Separate18-log.txt) |
 
-上述命令检查 Lean 声明。各份日志另含内核重放和 Nanoda 独立检查的结果。列出的主要定理只依赖 `propext`、`Classical.choice`、`Quot.sound`，未依赖 `sorryAx`。主项目的 [verify.sh](Lean/verify.sh) 不包含最后两个独立文件，详见 [Lean 说明](Lean/README.md)。
+第 384b 题的脚本使用 Python 3 编译 118 个 Lean 模块，并通过 `leanexport` 和 `nanoda_bin` 独立核验五个目标。各份日志另含内核重放和 Nanoda 独立检查的结果。列出的主要定理只依赖 `propext`、`Classical.choice`、`Quot.sound`，未依赖 `sorryAx`。主项目的 [verify.sh](Lean/verify.sh) 不包含第 302 题的两个独立文件及第 384b 题的复核脚本，详见 [Lean 说明](Lean/README.md)。
 
-[22 点边表与历史计算](check302.txt) · [第 242 题历史计算](check242.txt)。两道题的证明均不依赖这些计算。各篇均在 AI 辅助下完成，尚未经过同行评议。
+[22 点边表与历史计算](check302.txt) · [第 242 题历史计算](check242.txt)。上述证明均不依赖这些计算。各篇均在 AI 辅助下完成，尚未经过同行评议。

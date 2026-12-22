@@ -1,0 +1,91 @@
+{
+  "use_stdin": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "pp_to_stdout": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "Review017.bound",
+    "Review017.edge_cap",
+    "Review017.empty_edge_counterexample",
+    "WOW384bSpec.conjecture384b",
+    "Audit017.wow384b"
+  ],
+  "pp_options": {
+    "proofs": false
+  }
+}
+theorem Review017.bound.{u_1} :
+  forall {V : Type u_1} [inst._@.Expanded017.2518722083._hygCtx._hyg.3 : Fintype V]
+    [inst._@.Expanded017.2518722083._hygCtx._hyg.6 : DecidableEq V] (G : SimpleGraph V)
+    [inst._@.Expanded017.2518722083._hygCtx._hyg.11 : DecidableRel (SimpleGraph.Adj G)],
+  SimpleGraph.Connected G → LT.lt (OfNat.ofNat 2) (Fintype.card V) → Exists
+    (fun (D : Finset V) =>
+    And
+      (forall (v : V),
+      Not (Membership.mem D v) → LE.le (OfNat.ofNat 2) (Finset.card (Finset.filter (SimpleGraph.Adj G v) D)))
+      (LE.le (Nat.cast (Finset.card D))
+        (Int.floor
+          (HSub.hSub (Nat.cast (Fintype.card V))
+            (HDiv.hDiv
+              (Nat.cast
+                (Finset.card
+                  (Finset.image
+                    (fun (v : V) =>
+                    Finset.card
+                      (Finset.filter (fun (s : Finset V) => Membership.mem s v)
+                        (SimpleGraph.cliqueFinset G (OfNat.ofNat 3)))) Finset.univ))) (OfNat.ofNat 2)))))) :=
+  _
+
+theorem Review017.edge_cap.{u_1} :
+  forall {V : Type u_1} [inst._@.Expanded017.3184120229._hygCtx._hyg.3 : Fintype V]
+    [inst._@.Expanded017.3184120229._hygCtx._hyg.6 : DecidableEq V] (G : SimpleGraph V) (D : Finset V) (s : Nat),
+  LE.le (Finset.card (Finset.filter (fun (v : V) => LT.lt (OfNat.ofNat 1) (Audit017.d G D v)) D)) s → LE.le s
+      (Finset.card D) →
+  LE.le (Nat.cast (Finset.card (Audit017.Pair.edges G D)))
+    (HAdd.hAdd (HSub.hSub (Nat.cast (Finset.card D)) (Nat.cast s)) (Nat.cast (Nat.choose s (OfNat.ofNat 2)))) :=
+  _
+
+theorem Review017.empty_edge_counterexample.{u_1} :
+  forall {V : Type u_1} [inst._@.Expanded017.1045998547._hygCtx._hyg.3 : Fintype V]
+    [inst._@.Expanded017.1045998547._hygCtx._hyg.6 : DecidableEq V] (G : SimpleGraph V),
+  let D : Finset V := EmptyCollection.emptyCollection;
+  let s : Nat := OfNat.ofNat 1;
+  And (LE.le (Finset.card (Finset.filter (fun (v : V) => LT.lt (OfNat.ofNat 1) (Audit017.d G D v)) D)) s)
+    (Not
+      (LE.le (Nat.cast (Finset.card (Audit017.Pair.edges G D)))
+        (HAdd.hAdd (HSub.hSub (Nat.cast (Finset.card D)) (Nat.cast s)) (Nat.cast (Nat.choose s (OfNat.ofNat 2)))))) :=
+  _
+
+theorem WOW384bSpec.conjecture384b.{u_1} :
+  forall {α : Type u_1} [inst._@.ExactWOW384b.3461601726._hygCtx._hyg.3 : Fintype α]
+    [inst._@.ExactWOW384b.3461601726._hygCtx._hyg.6 : DecidableEq α] (G : SimpleGraph α)
+    [inst._@.ExactWOW384b.3461601726._hygCtx._hyg.11 : DecidableRel (SimpleGraph.Adj G)],
+  SimpleGraph.Connected G → LT.lt (OfNat.ofNat 2) (Fintype.card α) → (let T : Finset Nat :=
+    Finset.image (WOW384bSpec.numTrianglesAtVertex G) Finset.univ;
+  LE.le (Nat.cast (WOW384bSpec.kDominationNumber G (OfNat.ofNat 2)))
+    (Int.floor (HSub.hSub (Nat.cast (Fintype.card α)) (HDiv.hDiv (Nat.cast (Finset.card T)) (OfNat.ofNat 2))))) :=
+  _
+
+theorem Audit017.wow384b.{u} :
+  forall {V : Type u} [inst._@.WOW384b.2383361497._hygCtx._hyg.3 : Fintype V]
+    [inst._@.WOW384b.2383361497._hygCtx._hyg.6 : DecidableEq V] (G : SimpleGraph V),
+  SimpleGraph.Connected G → LT.lt (OfNat.ofNat 2) (Fintype.card V) → LE.le
+    (HAdd.hAdd (Audit017.γ G) (HDiv.hDiv (HAdd.hAdd (Audit017.t G) (OfNat.ofNat 1)) (OfNat.ofNat 2)))
+    (Fintype.card V) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 13242 declarations with no errors
+leanexport 0 nanoda 0
