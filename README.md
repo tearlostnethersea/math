@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md)
 
-本仓库收录三道图论猜想的证明与反例，以及四篇关于超越数和丢番图逼近的条件性研究笔记。图论主定理有 Lean 4 证明。各篇均在 AI 辅助下完成，尚未经过同行评议。
+本仓库收录五道图论猜想的证明与反例，以及四篇关于超越数和丢番图逼近的条件性研究笔记。图论主定理有 Lean 4 证明。各篇均在 AI 辅助下完成，尚未经过同行评议。
 
 ## Written on the Wall II · 图的支配数
 
@@ -31,6 +31,17 @@
 
 [图论题面、证明范围与复核步骤](GraphTheory/README.md) · [UHD 原题目录](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)
 
+
+### [第 232 题](GraphTheory/232.md) · 半径与外周点集偏心率
+
+证明 \(2\gamma_t(G)\ge r+e\)，并推广到任意三点距离不等式，给出无穷取等族。[英文证明](GraphTheory/WOWII-232/WOWII-232.md) · [Lean](GraphTheory/WOWII-232/Wow232.lean) · [核验日志](GraphTheory/WOWII-232/Wow232.verification.txt)
+
+### [第 325 题](GraphTheory/325.md) · 全支配集的极小性
+
+证明原猜想；在补图有边且满足原条件时，每个按包含极小的全支配集恰有两个顶点。[英文证明](GraphTheory/WOWII-325/WOWII-325.md) · [Lean](GraphTheory/WOWII-325/Wow325.lean) · [核验日志](GraphTheory/WOWII-325/Wow325.verification.txt)
+
+两题均尚未向题库提交，不主张首创。
+
 ## 超越数与丢番图逼近
 
 下列推导依赖各篇列出的外部命题。前 3 篇使用复 Schanuel 命题，第 05 篇使用曲线周期域上的子空间定理。详见[外部前提与题源](Transcendence/README.md)。
@@ -47,3 +58,9 @@
 ```sh
 lean +leanprover/lean4:v4.36.0 Transcendence/Checks.lean
 ```
+
+
+## 开放问题阶段性研究（未解决）
+
+- [朗道第四问题](NumberTheory/Landau-Fourth/README.md)：筛权极限、公共因子与频带判据；尚未证明素值无穷。
+- [Erdős 第 734 题](Combinatorics/Erdos-734/README.md)：已验证块重数轮廓证书；原问题未解决。

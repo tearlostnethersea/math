@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA256 EE47E9ACE208FEAE84DB07723C98B18DB458C68412DE2F7E308C6C7A3055AB00
+'LandauCollision.cross' depends on axioms: [propext, Quot.sound]
+'LandauCollision.witnessed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauCollision.primeRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauCollision.factorsAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauCollision.onlyTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

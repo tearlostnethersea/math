@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md) · [仓库首页](../README.md)
 
-题号取自 Ermelinda DeLaVina 维护的 [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)。第 242 题与第 302 题涉及全支配数 $\gamma_t(G)$，即与每个顶点的开邻域都有交集的顶点集的最小大小。
+题号取自 Ermelinda DeLaVina 维护的 [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)。第 232、242、302 和 325 题涉及全支配数 $\gamma_t(G)$，即与每个顶点的开邻域都有交集的顶点集的最小大小。
 
 [UHD 题面数据](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json) · [定义表](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)
 
@@ -35,6 +35,17 @@ $$
 $$
 
 第二个不等式来自每个顶点的离心率都不超过直径。第 242 题已有更早提交，这里不主张优先权。文中的无穷取等例族未形式化。
+
+
+## [第 232 题](232.md) · 半径与外周点集偏心率
+
+证明 \(2\gamma_t(G)\ge r+e\)，并推广到任意三点距离不等式，给出无穷取等族。[英文证明](WOWII-232/WOWII-232.md) · [Lean](WOWII-232/Wow232.lean) · [核验日志](WOWII-232/Wow232.verification.txt)
+
+## [第 325 题](325.md) · 全支配集的极小性
+
+证明原猜想；在补图有边且满足原条件时，每个按包含极小的全支配集恰有两个顶点。[英文证明](WOWII-325/WOWII-325.md) · [Lean](WOWII-325/Wow325.lean) · [核验日志](WOWII-325/Wow325.verification.txt)
+
+两题均尚未向题库提交，不主张首创。
 
 ## 如何复核
 

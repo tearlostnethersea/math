@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English** · [Repository home](../README.en.md)
 
-The numbering follows [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), maintained by Ermelinda DeLaVina. Conjectures 242 and 302 concern the total domination number $\gamma_t(G)$, the minimum size of a vertex set meeting every open neighborhood.
+The numbering follows [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), maintained by Ermelinda DeLaVina. Conjectures 232, 242, 302 and 325 concern the total domination number $\gamma_t(G)$, the minimum size of a vertex set meeting every open neighborhood.
 
 [UHD conjecture data](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json) · [Definitions](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/definitions.json)
 
@@ -35,6 +35,17 @@ $$
 $$
 
 The second inequality follows because every eccentricity is at most the diameter. An earlier submission exists for Conjecture 242. No priority is claimed here. The infinite family of equality cases in the note has not been formalized.
+
+
+## [Conjecture 232](WOWII-232/WOWII-232.md) · Radius and peripheral-set eccentricity
+
+A structural proof of the lower bound \(2\gamma_t(G)\ge r+e\), with a stronger three-point inequality and an infinite equality family. [Chinese proof](232.md) · [Lean](WOWII-232/Wow232.lean) · [Log](WOWII-232/Wow232.verification.txt)
+
+## [Conjecture 325](WOWII-325/WOWII-325.md) · Total domination
+
+The conjecture's complement-edge condition forces every inclusion-minimal total dominating set to have two vertices when the complement has an edge. [Chinese proof](325.md) · [Lean](WOWII-325/Wow325.lean) · [Log](WOWII-325/Wow325.verification.txt)
+
+Both proofs are unpublished, with no priority claim.
 
 ## Verification
 

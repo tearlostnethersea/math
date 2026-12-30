@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA256 78ECDD07D1B6FC6E79B64E361238A770D65138CF1AB8270769AF43B34743CEEB
+'ParityBridge.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityBridge.ratioWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityBridge.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityBridge.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityBridge.densityPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityBridge.short_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityBridge.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityBridge.moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

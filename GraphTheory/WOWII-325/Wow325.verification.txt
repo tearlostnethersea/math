@@ -1,0 +1,4 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA256 2A390F87BD029F7251831F1D235B57561BC378F4A7B1626B92363A529AE12620
+'Wow325.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow325.wow325' depends on axioms: [propext, Classical.choice, Quot.sound]

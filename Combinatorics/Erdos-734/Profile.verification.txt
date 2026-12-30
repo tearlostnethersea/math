@@ -1,0 +1,7 @@
+Lean 4.36.0 (commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9), Windows native independent replay, 2026-12-30, exit 0.
+SHA256 764DA90C757C919C7FDB18D767E6F5E0920F8CB715E9CBA100A125BCD8DAD8B0
+'BlockProfile.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockProfile.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockProfile.bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockProfile.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlockProfile.exactTest' depends on axioms: [propext, Classical.choice, Quot.sound]

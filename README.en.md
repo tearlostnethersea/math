@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English**
 
-This repository covers three graph theory conjectures and four conditional arguments in transcendence theory and Diophantine approximation. The main graph theory results have Lean 4 proofs. The notes were written with AI assistance and have not undergone peer review.
+This repository covers five graph theory conjectures and four conditional arguments in transcendence theory and Diophantine approximation. The main graph theory results have Lean 4 proofs. The notes were written with AI assistance and have not undergone peer review.
 
 ## Written on the Wall II · Domination in graphs
 
@@ -31,6 +31,17 @@ For every finite tree with at least two vertices, the inequality remains valid w
 
 [Graph theory results and verification guide](GraphTheory/README.en.md) · [Original UHD catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)
 
+
+### [Conjecture 232](GraphTheory/WOWII-232/WOWII-232.md) · Radius and peripheral-set eccentricity
+
+A structural proof of the lower bound \(2\gamma_t(G)\ge r+e\), with a stronger three-point inequality and an infinite equality family. [Chinese proof](GraphTheory/232.md) · [Lean](GraphTheory/WOWII-232/Wow232.lean) · [Log](GraphTheory/WOWII-232/Wow232.verification.txt)
+
+### [Conjecture 325](GraphTheory/WOWII-325/WOWII-325.md) · Total domination
+
+The conjecture's complement-edge condition forces every inclusion-minimal total dominating set to have two vertices when the complement has an edge. [Chinese proof](GraphTheory/325.md) · [Lean](GraphTheory/WOWII-325/Wow325.lean) · [Log](GraphTheory/WOWII-325/Wow325.verification.txt)
+
+Both proofs are unpublished, with no priority claim.
+
 ## Transcendence and Diophantine approximation
 
 The following notes are conditional on the external statements listed in the [assumptions and references](Transcendence/README.md). Notes 01–03 use the complex form of Schanuel’s conjecture. Note 05 uses a subspace theorem over a field of curve periods. The full notes are in Chinese.
@@ -47,3 +58,9 @@ The following notes are conditional on the external statements listed in the [as
 ```sh
 lean +leanprover/lean4:v4.36.0 Transcendence/Checks.lean
 ```
+
+
+## Open-problem research notes (not solutions)
+
+- [Landau's fourth problem](NumberTheory/Landau-Fourth/README.md): sieve limits, collision and frequency-band criteria; the prime-value infinitude question remains open.
+- [Erdős problem 734](Combinatorics/Erdos-734/README.md): verified profile certificate only; the original problem is not solved.

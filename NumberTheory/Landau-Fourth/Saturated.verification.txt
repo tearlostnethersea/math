@@ -1,0 +1,8 @@
+Lean 4.36.0 (commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9), Windows native independent replay, 2026-12-30, exit 0.
+SHA256 7C7D9D909839B3705628979510CB630913708DDD43731A533CFE813AFFFEC4F4
+'LandauSaturated.factorialAvoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauSaturated.largeFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauSaturated.overflow' depends on axioms: [propext, Quot.sound]
+'LandauSaturated.compositeResidual' depends on axioms: [propext, Quot.sound]
+'LandauSaturated.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauSaturated.fixedRow' depends on axioms: [propext, Classical.choice, Quot.sound]

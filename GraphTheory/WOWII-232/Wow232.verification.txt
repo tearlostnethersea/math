@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA256 03EF5B2D8EB9D943F9C8D108A036DC4AC9B1D0E9D13E42A61B1BEAFD244050DC
+'Wow232.attach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow232.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow232.threePoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow232.wow232' depends on axioms: [propext, Classical.choice, Quot.sound]
